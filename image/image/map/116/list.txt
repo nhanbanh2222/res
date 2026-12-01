@@ -1,0 +1,6 @@
+C:\Res\image\image\map\116\icon.png
+C:\Res\image\image\map\116\list.txt
+C:\Res\image\image\map\116\samll_map.png
+C:\Res\image\image\map\116\samll_map_s.png
+C:\Res\image\image\map\116\show1.jpg
+C:\Res\image\image\map\116\ShowList.bat
