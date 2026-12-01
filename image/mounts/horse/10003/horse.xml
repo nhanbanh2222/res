@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker http://www.codeandweb.com/texturepacker-->
+<!-- $TexturePacker:SmartUpdate:963af28954eec752bddfec09201e14e3:1/1$ -->
+<TextureAtlas imagePath="horse.png">
+    <SubTexture name="image_mounts_horse_10003_0" x="0" y="0" width="537" height="367" frameX="193" frameY="43" frameWidth="500" frameHeight="400"/>
+    <SubTexture name="image_mounts_horse_10003_1" x="0" y="367" width="537" height="367" frameX="193" frameY="57" frameWidth="500" frameHeight="400"/>
+    <SubTexture name="image_mounts_horse_10003_2" x="0" y="734" width="537" height="367" frameX="193" frameY="55" frameWidth="500" frameHeight="400"/>
+    <SubTexture name="image_mounts_horse_10003_3" x="0" y="1101" width="537" height="367" frameX="193" frameY="57" frameWidth="500" frameHeight="400"/>
+    <SubTexture name="image_mounts_horse_10003_4" x="0" y="1468" width="537" height="367" frameX="193" frameY="55" frameWidth="500" frameHeight="400"/>
+    <SubTexture name="image_mounts_horse_10003_5" x="0" y="1835" width="537" height="367" frameX="193" frameY="57" frameWidth="500" frameHeight="400"/>
+    <SubTexture name="image_mounts_horse_10003_6" x="0" y="2202" width="537" height="367" frameX="193" frameY="55" frameWidth="500" frameHeight="400"/>
+    <SubTexture name="image_mounts_horse_10003_7" x="0" y="2569" width="537" height="367" frameX="193" frameY="57" frameWidth="500" frameHeight="400"/>
+    <SubTexture name="image_mounts_horse_10003_8" x="0" y="2936" width="537" height="367" frameX="193" frameY="55" frameWidth="500" frameHeight="400"/>	
+</TextureAtlas>
